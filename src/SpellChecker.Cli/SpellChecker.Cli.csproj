@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SpellChecker.Cli</RootNamespace>
+    <AssemblyName>SpellChecker</AssemblyName>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SpellChecker.Core\SpellChecker.Core.csproj" />
+  </ItemGroup>
+
+</Project>
